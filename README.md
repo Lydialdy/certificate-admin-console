@@ -1,3 +1,6 @@
+cd ~/certificate-admin-console
+
+cat > README.md <<'EOF'
 # Certify — Certificate Admin Console
 
 A multi-tenant certificate administration console
@@ -167,3 +170,9 @@ Evidence:
 AI collaboration records and verification evidence
 are maintained under ai/.
 
+EOF
+
+git add README.md
+git commit -m "docs: document setup architecture and verified acceptance results"
+
+git status
