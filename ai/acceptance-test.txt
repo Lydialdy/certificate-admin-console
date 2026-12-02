@@ -1,0 +1,34 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.14.7, pytest-8.3.5, pluggy-1.7.0 -- /Users/chaojiwudidabaobei/certificate-admin-console/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/chaojiwudidabaobei/certificate-admin-console
+plugins: anyio-4.16.0
+collecting ... collected 9 items
+
+tests/test_acceptance.py::test_a1_tenant_isolation PASSED                [ 11%]
+tests/test_acceptance.py::test_a2_concurrent_idempotency PASSED          [ 22%]
+tests/test_acceptance.py::test_a3_payload_conflict PASSED                [ 33%]
+tests/test_acceptance.py::test_a4_learner_outcomes PASSED                [ 44%]
+tests/test_acceptance.py::test_a4_failed_learner_is_reported PASSED      [ 55%]
+tests/test_acceptance.py::test_a5_timezone_and_csv PASSED                [ 66%]
+tests/test_acceptance.py::test_a7_repeat_revocation PASSED               [ 77%]
+tests/test_acceptance.py::test_search_sort_pagination PASSED             [ 88%]
+tests/test_acceptance.py::test_invalid_actor_and_sort PASSED             [100%]
+
+=============================== warnings summary ===============================
+.venv/lib/python3.14/site-packages/starlette/testclient.py:37
+  /Users/chaojiwudidabaobei/certificate-admin-console/.venv/lib/python3.14/site-packages/starlette/testclient.py:37: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]
+
+.venv/lib/python3.14/site-packages/fastapi/routing.py:233
+.venv/lib/python3.14/site-packages/fastapi/routing.py:233
+.venv/lib/python3.14/site-packages/fastapi/routing.py:233
+.venv/lib/python3.14/site-packages/fastapi/routing.py:233
+.venv/lib/python3.14/site-packages/fastapi/routing.py:233
+.venv/lib/python3.14/site-packages/fastapi/routing.py:233
+.venv/lib/python3.14/site-packages/fastapi/routing.py:233
+  /Users/chaojiwudidabaobei/certificate-admin-console/.venv/lib/python3.14/site-packages/fastapi/routing.py:233: DeprecationWarning: 'asyncio.iscoroutinefunction' is deprecated and slated for removal in Python 3.16; use inspect.iscoroutinefunction() instead
+    is_coroutine = asyncio.iscoroutinefunction(dependant.call)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 9 passed, 8 warnings in 0.16s =========================
