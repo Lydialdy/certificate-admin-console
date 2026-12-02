@@ -167,3 +167,17 @@ Evidence:
 AI collaboration records and verification evidence
 are maintained under ai/.
 
+## Official Assessment Timing
+
+- Official start: 2026-12-02 18:57:14 (UTC+8)
+- Deadline: 2026-12-02 19:57:14 (UTC+8)
+- Recorded end: 2026-12-02 19:57:15 (UTC+8)
+- Total elapsed time: 1 hour and 1 second.
+
+Timing evidence:
+- `ai/assessment-start-time.txt`
+- `ai/assessment-end-time.txt`
+- `ai/assessment-timing.md`
+
+Note: `ai/repository-init.txt` records repository
+initialization, not the official assessment start.
