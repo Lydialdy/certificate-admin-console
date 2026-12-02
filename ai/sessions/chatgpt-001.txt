@@ -1,0 +1,113 @@
+怎么写入readme和AI session？
+直接在 Mac 上操作即可。README 是项目说明文档，AI Session 是完整的 AI 交互原始记录，两者的写入方式不同。
+
+一、写入 README.md
+1. 打开终端
+选择一个没有运行前后端服务的终端，执行：
+
+cd ~/certificate-admin-console
+touch README.md
+open -a "Visual Studio Code" README.md
+
+2. 写入内容
+在 VS Code 中打开的 README.md 文件里，复制我上一条消息 Step 37 中的 README 正文。
+
+从 # Certify — Certificate Admin Console 开始，到 are maintained under ai/. 结束。
+
+不要复制外面的 cat 命令和 EOF。
+
+按 Command + S 保存。
+
+3. 检查并提交
+回到终端：
+
+wc -l README.md
+head -20 README.md
+
+git add README.md
+git commit -m "docs: add project README"
+
+二、写入 AI Session
+这个部分需要保存真实对话，不能只写总结。
+
+1. 打开存放目录
+终端执行：
+
+cd ~/certificate-admin-console
+mkdir -p ai/sessions
+open ai/sessions
+
+Finder 会自动打开目标文件夹。
+
+2. 保存 ChatGPT 对话
+如果当前 ChatGPT 客户端提供原始会话导出功能，优先使用该功能。
+
+如果没有单独导出功能，可以尝试手动复制完整对话：
+
+在 ChatGPT 中复制完整的相关对话，包括你的提问、我的回答、代码、报错和修正过程。
+
+在终端执行下面的命令，打开文本文件。
+
+粘贴完整记录并保存，同时在完整性声明中说明手动导出的限制。
+
+touch ai/sessions/chatgpt-001.txt
+
+open -a "Visual Studio Code" ai/sessions/chatgpt-001.txt
+
+
+3. 写入 AI Session Index
+执行：
+
+open -a "Visual Studio Code" ai/session-index.csv
+
+第一行写入：
+
+session_id,tool,model,started_at,ended_at,export_file,purpose,related_commits
+后面每行对应一个真实会话，填写实际模型、开始和结束时间、文件路径、用途及关联 commit。无法获得的元数据应如实注明，不要编造。
+
+三、打开剩余交付文件
+一次性执行：
+
+cd ~/certificate-admin-console
+
+touch written-answers.md
+
+open -a "Visual Studio Code" \
+  README.md \
+  ai/session-index.csv \
+  ai/decision-log.md \
+  ai/completeness-declaration.md \
+  written-answers.md
+
+这些文件会在 VS Code 中分别打开。
+
+交付文件检查清单
+
+0/6
+
+README.md：项目说明
+
+ai/sessions/：完整 AI 原始记录
+
+ai/session-index.csv：会话索引
+
+ai/decision-log.md：决策日志及会话关联
+
+ai/completeness-declaration.md：真实完整性声明
+
+written-answers.md：独立完成三道笔试题
+四、检查是否写入成功
+全部保存后执行：
+
+cd ~/certificate-admin-console
+
+ls -lh README.md written-answers.md
+ls -lh ai/
+ls -lh ai/sessions/
+
+wc -l README.md ai/sessions/*
+
+git status
+
+现在优先完成 README 和 AI 原始记录保存。 我无法直接访问你 Mac 上的文件，因此需要通过上述终端输出确认写入结果。第六部分则留给你独立作答。
+

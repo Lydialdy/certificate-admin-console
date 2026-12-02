@@ -1,0 +1,3 @@
+session_id,tool,model,started_at,ended_at,export_file,purpose,related_commits
+chatgpt-session-001,ChatGPT,unknown,unknown,unknown,ai/sessions/chatgpt-session-001.pdf,Partial PDF export of project execution guidance,unknown
+chatgpt-text-001,ChatGPT,unknown,unknown,unknown,ai/sessions/chatgpt-001.txt,Partial text conversation record,unknown
