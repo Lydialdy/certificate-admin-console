@@ -1,0 +1,17 @@
+A6 PERFORMANCE VERIFICATION
+----------------------------------------
+Matching exported rows: 99,999
+First filtered export: 0.146s
+Second filtered export: 0.118s
+Concurrent list: 0.017s
+Full exported rows: 100,000
+First full export: 0.115s
+Second full export: 0.116s
+CSV size: 5.63 MiB
+SHA256: 94cfb7d0526ebf049ef6fd856670c8e52d1acce4ca5bea42971b39cc9a6b72c1
+Deterministic output: PASS
+Expected filtered sort order: PASS
+Tenant isolation: PASS
+Local calendar dates: PASS
+Concurrent list request: PASS
+A6: PASS

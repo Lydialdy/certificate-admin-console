@@ -1,0 +1,3 @@
+Database: large.db
+East certificates: 100,000
+Generation time: 0.262s
